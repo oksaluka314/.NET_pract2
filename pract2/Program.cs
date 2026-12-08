@@ -236,7 +236,6 @@ class Program
             return true;
         }
 
-        // Поліморфізм: виклик virtual/override-методу через базовий тип
         foreach (DeliveryMethod method in methods)
         {
             method.PrintInfo();
